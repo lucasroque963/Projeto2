@@ -12,7 +12,7 @@ Programa exclusivo e gratuito, promovido pelo  Curso Programação Web para ensi
 </p>
 
 <p align="center">
-  <img alt="Projeto2" src="./img/img_projeto2.jpeg">
+  <img alt="Projeto2" src=".github/img_projeto2.jpeg">
 </p>
 
 <br>
