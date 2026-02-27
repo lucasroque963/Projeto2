@@ -1,0 +1,44 @@
+@media screen and (max-width:1005px){
+    .navbar{
+        position: relative;
+    }
+    
+    .link{
+        display: none;
+    }
+
+    .logo{
+        margin: 0;
+        text-align: center;
+    }
+
+    .header{
+        padding-top: 50px;
+    }
+
+    .header-conteudo{
+        flex: 100%;
+        margin: 5%;
+        text-align: center;
+    }
+
+    .header-conteudo p{
+        text-align: center;
+    }
+
+    .imagem{
+        flex: 100%;
+        margin: 5%;
+        text-align: center;
+    }
+
+    .Card{
+        width: 100%;
+
+    }
+
+    .section{
+        width: 100%;
+        margin-top: 90%;
+    }
+}
