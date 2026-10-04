@@ -1,4 +1,4 @@
-<h1 align="center"> Projeto2 </h1>
+<h1 align="center"> Landing Page Responsiva </h1>
 
 <p align="center">
 Programa exclusivo e gratuito, promovido pelo  Curso Programação Web para ensino de tecnologias WEB.
